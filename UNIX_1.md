@@ -83,7 +83,6 @@ int sigaction(int sig, const struct sigaction *restrict act, struct sigaction *o
 - 사용자 정의 시그널, kill을 통해 시그널 전달.
 
 ### 참고
-[sigaction](https://www.joinc.co.kr/w/man/2/sigaction)
-[signal - kill](https://m.blog.naver.com/PostView.naver?blogId=it_sion&logNo=220821117699&proxyReferer=https:%2F%2Fwww.google.co.jp%2F)
-[]
+[sigaction](https://www.joinc.co.kr/w/man/2/sigaction)\
+[signal - kill](https://m.blog.naver.com/PostView.naver?blogId=it_sion&logNo=220821117699&proxyReferer=https:%2F%2Fwww.google.co.jp%2F)\
 [signal 정리](https://m.blog.naver.com/PostView.naver?blogId=shheroes&logNo=220410775078&proxyReferer=https:%2F%2Fwww.google.co.jp%2F)
