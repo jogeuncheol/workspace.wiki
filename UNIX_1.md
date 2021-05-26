@@ -9,9 +9,14 @@
 > [freebsd - man signal](https://www.freebsd.org/cgi/man.cgi?sektion=3&query=signal)
 
 ### b. kill
+```c
+int kill(pid_t pid, int sig);
+```
 - 프로세스를 종료하는 명령어
 - 터미널에서 특정 프로세스를 종료 시킬 경우 사용한다.
+- 또는 다른 프로세스에 시그널을 전달할 때 사용한다.
 - ex) kill PID (kill 1024)
+- kill -l 로 시그널 목록을 볼 수 있다.
 
 > [freebsd - man kill](https://www.freebsd.org/cgi/man.cgi?query=kill&sektion=1&format=html)
 
@@ -74,6 +79,11 @@ int sigaction(int sig, const struct sigaction *restrict act, struct sigaction *o
 - `act`가 `null`이 아니라면 `sig`번호를 가지는 시그널에 대해서 act함수가 설정된다.
 - `oact`가 `null`이 아ㅣ라면 이전의 액션은 `oact`에 저장된다.
 
+### h. SIGUSR1, SIGUSR2
+- 사용자 정의 시그널, kill을 통해 시그널 전달.
 
 ### 참고
 [sigaction](https://www.joinc.co.kr/w/man/2/sigaction)
+[signal - kill](https://m.blog.naver.com/PostView.naver?blogId=it_sion&logNo=220821117699&proxyReferer=https:%2F%2Fwww.google.co.jp%2F)
+[]
+[signal 정리](https://m.blog.naver.com/PostView.naver?blogId=shheroes&logNo=220410775078&proxyReferer=https:%2F%2Fwww.google.co.jp%2F)
