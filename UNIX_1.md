@@ -39,3 +39,29 @@
 > [freebsd - man fork](https://www.freebsd.org/cgi/man.cgi?query=fork&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
 
 ### d. pause
+- 퍼즈 함수를 호출하면 시그널을 수신할 때까지 대기 상태가 된다.
+- 어떤 시그널이 발생하기 전까지 대기상태를 유지할 때 사용하면 유용하다.
+
+> [freebsd - man pause](https://www.freebsd.org/cgi/man.cgi?query=pause&sektion=3&apropos=0&manpath=FreeBSD+13.0-RELEASE+and+Ports)
+
+### e. sleep
+- 지정된 초 만큼 대기하는 함수이다.
+- second
+
+> [freebsd - man sleep](https://www.freebsd.org/cgi/man.cgi?query=sleep&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+
+### + usleep
+- 지정된 밀리초 만큼 대기하는 함수이다.
+- millisecond
+
+> [freebsd - man usleep](https://www.freebsd.org/cgi/man.cgi?query=usleep&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+
+### f. exit
+- 프로세스를 종료할 때 사용된다.
+- return과 exit는 시스템의 입장에서는 동일하다.
+- 프로세스의 종료 상태를 함수의 인자로 지정하여 사용한다.
+- 부모 프로세스에게 알려줄 수 있는 값이다.
+- ex) exit(-1) == 오류상태임을 알림
+
+> [freebsd - man exit](https://www.freebsd.org/cgi/man.cgi?query=exit&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+
