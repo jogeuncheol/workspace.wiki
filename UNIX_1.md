@@ -22,3 +22,20 @@
 - 최대 프로세스 ID에 도달하면, 1번 부터 사용하지 않는 프로세스 ID를 찾아 할당한다.
 
 > [freebsd - man getpid](https://www.freebsd.org/cgi/man.cgi?query=getpid&sektion=2&apropos=0&manpath=FreeBSD+13.0-RELEASE+and+Ports)
+
+### + getppid
+- 부모 프로세스의 ID를 얻는 함수이다.
+- 부모 프로세스가 fork() 할 때 자식 프로세스가 생성되며, 생성된 자식 프로세스에서는 생성한 부모 프로세스의 ID를 언제든지 조회 가능하다.
+- 자식 프로세스보다 부모 프로세스가 먼저 종료되면 자식 프로세스의 부모 프로세스는 init으로 변경되며, init 프로그램의 PID인 1로 변경된다.
+
+### + fork
+- 현재 실행중인 프로세스와 동일한 기능을 하는 새로운 프로세스를 생성한다.
+- 새로운 프로세스를 자식 프로세스라고 한다.
+- 부모 프로세스와 자식 프로세스는 PID가 서로 다르다.
+- 자식 프로세스의 PPID는 부모 프로세스의 PID와 같다.
+- 시그널 설정은 상속되지 않는다.
+- open된 파일은 유지되지만, file lock은 자식 프로세스에서 해제된다.
+
+> [freebsd - man fork](https://www.freebsd.org/cgi/man.cgi?query=fork&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+
+### d. pause
