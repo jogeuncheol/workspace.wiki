@@ -84,5 +84,6 @@ int sigaction(int sig, const struct sigaction *restrict act, struct sigaction *o
 
 ### 참고
 [sigaction](https://www.joinc.co.kr/w/man/2/sigaction)\
+[ch6-signal](https://www.joinc.co.kr/w/Site/system_programing/Book_LSP/ch06_Signal)\
 [signal - kill](https://m.blog.naver.com/PostView.naver?blogId=it_sion&logNo=220821117699&proxyReferer=https:%2F%2Fwww.google.co.jp%2F)\
 [signal 정리](https://m.blog.naver.com/PostView.naver?blogId=shheroes&logNo=220410775078&proxyReferer=https:%2F%2Fwww.google.co.jp%2F)
