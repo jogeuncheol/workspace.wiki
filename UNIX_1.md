@@ -77,7 +77,7 @@ int sigaction(int sig, const struct sigaction *restrict act, struct sigaction *o
 - 특정 시그널의 수신에 대해서 취할 액션을 설정하거나 변경하기 위해서 사용된다.
 - `sig`는 시그널을 명시한다. SIGKILL, SIGSTOP을 제외한 모든 시그널이 가능하다.
 - `act`가 `null`이 아니라면 `sig`번호를 가지는 시그널에 대해서 act함수가 설정된다.
-- `oact`가 `null`이 아ㅣ라면 이전의 액션은 `oact`에 저장된다.
+- `oact`가 `null`이 아니라면 이전의 액션은 `oact`에 저장된다.
 
 ### h. SIGUSR1, SIGUSR2
 - 사용자 정의 시그널, kill을 통해 시그널 전달.
