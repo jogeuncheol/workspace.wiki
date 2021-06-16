@@ -12,6 +12,10 @@ int access(const char *path_name, int mode);
 - 3. W_OK 쓰기 가능한지 확인
 - 4. X_OK 실행 가능한지 확인
 
+### return
+- 0 R_W_X 가능하거나 F 파일이 존재함
+- -1 mode에 대해 하나 이상 거절되었거나 에러가 있음. 자세한 내용은 errno에 세팅됨
+
 ### 참고
 - [access()](http://forum.falinux.com/zbxe/index.php?document_srl=412987&mid=C_LIB)
 
